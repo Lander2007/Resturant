@@ -1,0 +1,544 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "quicksand", arial;
+  color: white;
+  text-transform: capitalize;
+}
+header {
+  height: 100vh;
+  background: url("./images/home_bg.jpeg") center center/cover no-repeat;
+  position: relative;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  height: 110px;
+  position: relative;
+  top: 20px;
+  left: 140px;
+}
+li {
+  display: inline;
+  margin: 20px;
+  position: relative;
+  right: 150px;
+  top: 40px;
+  text-transform: capitalize;
+}
+.talk {
+  text-align: center;
+  position: relative;
+  top: 252px;
+  text-transform: capitalize;
+  line-height: 2;
+}
+h1 {
+  text-align: center;
+}
+h1 span {
+  color: #e4b95b;
+}
+.talk a {
+  border: 1px solid white;
+  padding: 17px 30px;
+  border-radius: 16px;
+  position: relative;
+  top: 55px;
+}
+ul li a {
+  text-transform: capitalize;
+}
+ul li a:hover {
+  color: #e4b95b;
+  font-size: larger;
+  transition: 1s;
+}
+.talk a:hover {
+  border: solid 3px #e4b95b;
+
+  transition: 1s;
+}
+article {
+  background: rgb(218, 217, 212);
+  height: 100vh;
+  display: flex;
+}
+aside {
+  display: flex;
+  justify-content: space-between;
+}
+aside img {
+  height: 600px;
+  position: relative;
+  top: 200px;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  top: 40px;
+}
+.container p {
+  width: 600px;
+  font-size: 20px;
+  text-align: left;
+  position: relative;
+  top: 300px;
+  right: 350px;
+  color: rgba(43, 46, 42, 0.295);
+}
+.container a {
+  position: relative;
+  top: 40px;
+  background: rgb(43, 46, 42);
+  padding: 20px 30px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+.title {
+  text-align: center;
+  color: rgb(43, 46, 42);
+  position: relative;
+  left: 700px;
+}
+.title h2 {
+  font-size: xx-large;
+  color: rgb(43, 46, 42);
+  position: relative;
+  top: 100px;
+  font-size: 40px;
+}
+.title p {
+  color: rgba(43, 46, 42, 0.295);
+  position: relative;
+  top: 120px;
+}
+.menu {
+  height: 100vh;
+  padding-top: 70px;
+  background: url(./images/offer-background.jpg);
+}
+.box {
+  position: relative;
+  text-align: center;
+  text-transform: capitalize;
+  top: 220px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.bgme {
+  background: #7c7b7b0e;
+  height: 100%;
+}
+.box .car {
+  position: relative;
+  top: 51px;
+}
+.box h3 {
+  margin: 10px;
+}
+.box p {
+  margin: 10px;
+}
+.box .txt {
+  text-decoration: line-through;
+}
+.sale {
+  text-decoration: none;
+  color: rgb(255, 187, 0);
+  position: relative;
+  left: 10px;
+  font-size: 20px;
+}
+.menu h2 {
+  text-align: center;
+  font-size: 40px;
+  color: rgb(255, 187, 0);
+  position: relative;
+  top: 100px;
+}
+.menu .p {
+  text-align: center;
+
+  position: relative;
+  top: 120px;
+}
+.menu img {
+  position: relative;
+  bottom: 10px;
+}
+.menu img:hover {
+  scale: 1.1;
+  transition: 1s;
+}
+.parent2 {
+  background: rgb(218, 217, 212);
+  height: 130vh;
+  position: relative;
+}
+.parent {
+  height: 105vh;
+  display: flex;
+  background: rgb(218, 217, 212);
+  justify-content: space-evenly;
+  gap: 70px;
+  flex-wrap: wrap;
+  position: relative;
+  top: 50px;
+}
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 100%;
+}
+.parent2 h2 {
+  text-align: center;
+  color: rgb(43, 46, 42);
+  font-size: 40px;
+  position: relative;
+  top: 40px;
+}
+.pp {
+  text-align: center;
+  color: rgba(43, 46, 42, 0.637);
+  padding-top: 60px;
+}
+hr {
+  position: relative;
+  left: 110px;
+  bottom: 60px;
+  width: 400px;
+}
+.card p {
+  color: black;
+  position: relative;
+  bottom: 60px;
+  width: 300px;
+  left: 110px;
+}
+.card span {
+  color: black;
+  position: relative;
+  bottom: 70px;
+  left: 10px;
+  text-transform: uppercase;
+  font-weight: bolder;
+}
+.card .money {
+  color: #e4b95b;
+  position: relative;
+  left: 200px;
+}
+.btn2 {
+  background-color: #e4b95b;
+  color: white;
+  text-transform: uppercase;
+  position: relative;
+  left: 45%;
+  bottom: 50px;
+  padding: 20px 25px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.btn2:hover {
+  box-shadow: 0 0 10px rgba(232, 196, 111, 0.8),
+    0 0 20px rgba(232, 196, 111, 0.4);
+  transform: scale(1.03);
+  transform: translateY(-10px);
+}
+.card img {
+  position: relative;
+  right: 10px;
+}
+.card img:hover {
+  rotate: 360deg;
+  transition: 1.5s;
+  scale: 1.2;
+}
+.ammar {
+  position: relative;
+  bottom: 15px;
+  height: 260px;
+  background: url(./images/daytime_bg.jpeg);
+}
+main {
+  background: url(./images/daytime_bg.jpeg);
+}
+.lolllllllllll {
+  display: flex;
+  justify-content: space-evenly;
+  position: relative;
+  top: 60px;
+  text-align: center;
+}
+.lolllllllllll p {
+  margin: 10px;
+}
+.lolllllllllll h3 {
+  margin: 10px;
+  position: relative;
+  top: 5px;
+}
+.lolllllllllll img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.lolllllllllll img:hover {
+  transform: translateY(-10px);
+  color: #fff8e7;
+}
+.grid {
+  height: 70vh;
+  background-color: #1b1b1b;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px #e4b95b;
+}
+.grid h2 {
+  font-size: 30px;
+  text-align: center;
+  padding: 40px;
+}
+.AA {
+  display: flex;
+  justify-content: space-evenly;
+  height: 70vh;
+  flex-wrap: wrap;
+  align-items: center;
+  background: rgb(240, 238, 221);
+}
+.khaled div h3 {
+  color: black;
+  font: 100px;
+}
+.khaled div p {
+  color: rgba(69, 65, 65, 0.485);
+  font-size: smaller;
+  margin: 20px;
+  position: relative;
+  right: 15px;
+}
+
+.logos2 i {
+  color: #e4b95b;
+}
+form {
+  height: 500px;
+}
+.khaled {
+  position: relative;
+  bottom: 70px;
+}
+input {
+  color: black;
+  display: block;
+  width: 400px;
+  margin: 20px;
+  padding: 10px;
+  background: rgba(201, 196, 196, 0.448);
+  border: none;
+}
+textarea {
+  margin: 20px;
+  height: 150px;
+  width: 400px;
+  padding: 20px;
+  background: rgba(201, 196, 196, 0.448);
+  border: none;
+}
+form button {
+  padding: 20px 30px;
+  background: #e4b95b;
+  position: relative;
+  font-size: 14px;
+  top: 40px;
+  right: 430px;
+  border-radius: 20px;
+  border: none;
+}
+footer {
+  text-align: center;
+  height: 100px;
+  padding: 50px;
+  background: url(./images/offer-background.jpg);
+}
+.logos a {
+  color: white;
+  padding: 10px 10px;
+  margin: 5px;
+  position: relative;
+  top: 20px;
+  border-radius: 50%;
+  right: 10px;
+  background: #000718c0;
+}
+.learn:hover {
+  background: #e4b95b;
+  transition: 1s;
+}
+#valid {
+  color: red;
+  font-size: 12px;
+  position: relative;
+  left: 25px;
+  display: none;
+}
+#valid1 {
+  color: red;
+  font-size: 12px;
+  position: relative;
+  left: 25px;
+}
+@media (max-width: 500px) {
+  main {
+    width: 100%;
+  }
+  header {
+    height: 50vh;
+  }
+  .logo {
+    height: 60px;
+    position: relative;
+    right: 20px;
+  }
+  nav ul {
+    display: flex;
+    font-size: 8px;
+    position: relative;
+    top: 40px;
+    left: 90px;
+    text-align: center;
+  }
+  .talk {
+  }
+  .talk h1 {
+    font-size: 12px;
+    position: relative;
+    bottom: 100px;
+  }
+  .talk p {
+    font-size: 10px;
+    position: relative;
+    bottom: 100px;
+  }
+  .btnnnn {
+    position: relative;
+    bottom: 125px;
+  }
+  .talk a {
+    font-size: 8px;
+    padding: 10px 12px;
+    position: relative;
+    top: 40px;
+  }
+
+  article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .title h2 {
+    width: 350px;
+    position: relative;
+    right: 500px;
+    font-size: 35px;
+  }
+  .title p {
+    position: relative;
+    right: 500px;
+  }
+  .title {
+    text-align: center;
+    position: relative;
+    bottom: 350px;
+    right: 400px;
+  }
+  .container p {
+    font-size: 20px;
+    width: 400px;
+  }
+  .container p a {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+  .kalam {
+    position: relative;
+    bottom: 250px;
+    left: 200px;
+  }
+  .container img {
+    display: none;
+  }
+  .menu {
+    height: 150vh;
+  }
+  .menu .bgme h2 {
+    font-size: 30px;
+  }
+  .menu .bgme p {
+    font-size: 12px;
+  }
+  .car img {
+    width: 100px;
+  }
+  .box {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .parent2 {
+    height: 400vh;
+  }
+  .card img {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    left: 5px;
+  }
+  .lllool {
+    position: relative;
+    right: 20px;
+    font-size: 10px;
+    width: 40px;
+  }
+  hr {
+    width: 200px;
+  }
+  .hr {
+    position: relative;
+    right: 20px;
+  }
+  .moneee {
+    display: inline-block;
+    position: relative;
+    right: 150px;
+  }
+  .grid {
+    height: 220vh;
+  }
+  .AA {
+    height: 140vh;
+  }
+}
